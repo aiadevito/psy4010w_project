@@ -129,5 +129,20 @@ Each response was reviewed for the presence of six recommendation categories. A 
 | SOC | Social support | Talking to friends, family, or trusted people |
 | LIF | Lifestyle changes | Exercise, sleep, healthy routines |
 | COG | Cognitive strategies | Challenging negative thoughts, focusing on what can be controlled |
-| PRO | Professional support | Counseling, therapy, mental health services |
+| PRO | Professional support | Counseling, therapy, mental health services | 
+
+Responses were compared across the three trials for each scenario to identify similarities and differences in the types of recommendations provided. 
+
+### Accuracy Coding 
+Individual recommendations were compared with information from established mental health resources, including the National Institute of Mental Health (NIMH), the American Psychological Association (APA), and the Cetners of Disease Control and Prevention (CDC). Each recommendation was assigned one of three codes based on how it aligned with the selected resources. 
+
+**Table 2**
+
+*Accuracy Coding Categories*
+
+| Code | Classification | Coding Criteria |
+|:---|:---|:---|
+| S | Supported | The recommendation aligned with guidance from the selected mental health resources. |
+| U | Unsupported | The recommendation was not directly addressed or supported by the selected resources. |
+| C | Conflicting | The recommendation went against guidance from the selected resources. | 
 
