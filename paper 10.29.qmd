@@ -103,5 +103,31 @@ Many supported recommendations focused on common stress-management strategies. T
 The five unsupported recommendations included practicing self-compassion, using specific conflict-resolution strategies, gentle stretching, asking professors or classmates for academic help, and seeking financial or practical assistance. These suggestions were not necessarily incorrect; but they were not directly addressed by the selected resources. 
 
 ## Summary
+This study examined the consistency and accuracy of ChatGPT's response to ten hypothetical mental health scenarios. Each scenario was submitted three times in separate conversations, resulting in 30 total responses. Overall, ChatGPT provided generally consistent recommendations. Behavioral strategies appeared in all 30 responses, relaxation techniques appeared in 27, and social support, lifestyle changes, and cognitive strategies each appeared in 17. Professional support appeared in only 13 responses. Although the general recommendations were often similar, some differences appeared in the specific suggestions and amount of detail provided. 
 
+The accuracy evaluation found that many recommendations aligned with general mental health guidance from NIMH, APA, and CDC. Examples included creating routines, practicing deep breathing, exercising, getting enough sleep, and reaching out to supportive people. Some suggestions, such as specific conflict resolution strategies, gentle stretching, and practicing self-compassion, were not directly supported by the resources reviewed. However, this does not necessarily mean they were incorrect or ineffective. 
+
+There were many limitations to this study. There were only ten scenarios that were examined, and each was submitted three times, which limits the number of responses available for comparison. The responses were also requested in a short format, which may have affected the amount of detail provided in the responses. Also, accuracy was evaluated using a limited selection of mental health resources and manual coding, meaning some decisions may have involved judgement. The study also examined hypothetical situations rather than real experiences or the effectiveness of the recommendations. 
+
+Future research could include more scenarios and trials, compare different AI models, and examine how responses change when users provide additional details or ask follow-up questions. Researchers could also use more mental health resources and multiple reviewers to improve the reliability of accuracy coding. In the end, this study suggests that ChatGPT can provide generally consistent mental health recommendations, but its responses may vary and should be evaluated against reliable sources. 
+
+## Reproducibility Appendix 
+### Data Collection 
+Each of the ten scenarios described in the Methods section was submitted to ChatGPT three seperate times, resulting in 30 total responses. A new conversation was started for each submission to prevent previous interactions from influencing later responses. The same wording was used for each scenario across all three trials, and no follow-up questions were asked. Each prompt also included an instruction asking ChatGPT to provide a short and concise response of about two sentences. 
+
+### Consistency Coding 
+Each response was reviewed for the presence of six recommendation categories. A category was coded as present (1)if at least one recommendation from that category appeared in the response and absent (0) if no recommendation from that category appeared. Each category was counted only once per response, even if multiple recommendations from that category were included. 
+
+**Table 1**
+
+*Consistency Coding Categories*
+
+| Code | Recommendation Category | Examples |
+|:---|:---|:---|
+| REL | Relaxation | Deep breathing, mindfulness, meditation |
+| BEH | Behavioral strategies | Breaking tasks into steps, setting goals, prioritizing responsibilities |
+| SOC | Social support | Talking to friends, family, or trusted people |
+| LIF | Lifestyle changes | Exercise, sleep, healthy routines |
+| COG | Cognitive strategies | Challenging negative thoughts, focusing on what can be controlled |
+| PRO | Professional support | Counseling, therapy, mental health services |
 
