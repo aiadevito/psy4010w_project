@@ -5,8 +5,8 @@ author:
   - name: Abigail Iadevito
     affiliations: University of Missouri
     corresponding: true
-abstract: "A brief summary of the paper goes here."
-keywords: [keyword1, keyword2]
+abstract: "As artificial inteligence becomes more common, it is importat to understand the quality of mental health information it provides. This study explored how consistently ChatGPT responds to repeated mental health scenarios and how well its recommendations align with established mental health resources. Ten hypothetical scenarios were submitted three times each, and the responses were evaluated for consistency and accuracy. The study provides insight into the potential benefits and limitations of using AI for general mental health guidance."
+keywords: [Artificial Intelligence, ChatGPT, mental health, consistency, accuracy]
 format:
   apaquarto-html:
     toc: false
