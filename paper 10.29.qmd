@@ -90,7 +90,18 @@ Consistency and accuracy ere evaluated separately because receiving similar reco
 
 ## Results 
 
-(preliminary)
+### Consistency 
+Overall, ChatGPT provided generally consistent recommendations across the ten scenarios. Behavioral strategies was the most common category, appearing in all 30 responses. These recommendations included breaking tasks into smaller steps, setting goals, prioritizing responsibilities, and creating schedules. Relaxation techniques were also common, appearing in 27 responses. These included deep breathing, mindfulness, meditation, and taking breaks. 
 
-For the first scenario academic stress, ChatGPT's responses were generally consistent across all three trials. All responses recommended time management, breaking assignments into smaller tasks, relaxation techniques, healthy habits, and reaching out for support. However, trials two and three provided more detailed suggestions and mentioned campus counseling, which was not specifically included in trial one. Overall, the main recommendations were similar, but the level of detail varied. 
+Social support, lifestyle changes and cognitive strategies each appeared in 17 responses. Professional support was mentioned less frequently, appearing in 13 responses. Although the main recommendation categories were often similar across trials, some differences appeared in the specific suggestions and level of detail provided. For example some responses mentioned counseling and speaking with a mental health professional, while others focused more on everyday coping strategies. Overall, the responses showed consistency in the general types of recommendations provided, although the specific advice varied between trials. 
+
+### Accuracy 
+The accuracy review found that most of the recommendations provided by ChatGPT were supported by the selected mental health resources. Of the 30 distinct recommendations identified across the 30 responses, 25 were coded as supported, while 5 were coded as unsupported by the sources reviewed. No recommendations were identified as conflicting with the guidance from NIMH, APA, CDC. 
+
+Many supported recommendations focused on common stress-management strategies. These included breaking larger tasks into smaller steps, setting priorities, practicing deep breathing, using meditation or mindfulness, exercising, maintaining a consistent sleep schedule, and reaching out to friends or family. Recommendations to seek therapy or counseling were also consistent with the resources, which discusses professional support when mental health concerns persist or become difficult to manage. 
+
+The five unsupported recommendations included practicing self-compassion, using specific conflict-resolution strategies, gentle stretching, asking professors or classmates for academic help, and seeking financial or practical assistance. These suggestions were not necessarily incorrect; but they were not directly addressed by the selected resources. 
+
+## Summary
+
 
