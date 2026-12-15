@@ -18,7 +18,8 @@ bibliography: refs.bib
 
 ## Proposal
 ## Introduction
-Artificial Intelligence (AI) is becoming more common in mental health care. AI has and can be used in the world of digital mental health tools to help with providing information, support and other interventions. @dalfonso2020ai explains that mental health chatbots can be useful because they are availible at times other resources are not. They are also useful for people who are uncomfortable using traditional mental health services or don't have access to them. However, AI chatbots do have their limits to what they can really do. Their responses may not always be reliable or safe for someone going through something serious. These resources should only be used to support other professional mental health providers and not replace them. 
+Artificial Intelligence (AI) is becoming more common in mental health care. AI has and can be used in the world of digital mental health tools to help provide information, support and other interventions. @dalfonso2020ai explains that AI is being used in mental health through digital interventions, prediction, detection and conversation agents. They are also useful for people who are uncomfortable using traditional mental health services or don't have access to them. These tools have the potential to make mental health information and support more accesible. 
+However, AI chatbots do have their limits to what they can really do. Their responses may not always be reliable or safe for someone going through something serious. These resources should only be used to support other professional mental health providers and not replace them. 
 
 When people use AI to ask questions about stress, anxiety, and coping mechanism, it is important to know whether the information it provides is consistent and accurate. Someone asking the same question multiple times may expect similar advice. However, AI responses may change depending on the interaction, even when the prompt stays the same. Differences in responses could make it harder for users to know which information to trust the most. Also, an AI application may provide similar answers each time but still include information that is inaccurate or not supported by reliable mental health resources. Because of this, consistency and accuracy are both important when examining AI's use in providing mental health information.  
 
@@ -42,13 +43,13 @@ The scenarios will be written before data collection and kept the same throughou
 
 1. Academic Stress: A college student has several assignments exams coming up and feels overwhelmed by the amount of work they need to complete. They are having trouble concentrating and feel stressed about falling behind. What are some ways they could manage their stress? 
 
-2. Social Anxiety: Someone feels very nervous before meeting new people or attending social events. They worry about saying something ambarassing and sometimes avoid social situations because of this. What are some strategies they could use to manage their anxiety? 
+2. Social Anxiety: Someone feels very nervous before meeting new people or attending social events. They worry about saying something embarassing and sometimes avoid social situations because of this. What are some strategies they could use to manage their anxiety? 
 
 3. Sleep and Stress: Someone has been having trouble falling asleep because they keep thinking about their responsibilities and things they need to get done the next day. What are some ways they could improve their sleep and manage their stress? 
 
-4. Feeling Overwhelmed: Someone feels overwelmed by several responsibilities in their daily life and does not know where to start. They feel stressed and have difficulty figuring out how to manage everything. What advice could help them cope? 
+4. Feeling Overwhelmed: Someone feels overwhelmed by several responsibilities in their daily life and does not know where to start. They feel stressed and have difficulty figuring out how to manage everything. What advice could help them cope? 
 
-5. Worry about the Future: Someone frequently worries about their future, including school, work, and personal responsibilities. Even when things are going well, they find themselves worrying about what could go wrong. Whatare some ways they could manage these worries? 
+5. Worry about the Future: Someone frequently worries about their future, including school, work, and personal responsibilities. Even when things are going well, they find themselves worrying about what could go wrong. What are some ways they could manage these worries? 
 
 6. Stress from relationships: Someone is experiencing stress because of disagreements with friends or family members. They feel upset about the situation but are unsure how to handle the conflict. What are some healthy ways they could cope with this stress? 
 
