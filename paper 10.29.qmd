@@ -31,55 +31,56 @@ The purpose of this study is to examine the consistency and accuracy of ChatGPT'
 2. How accurately do ChatGPT's reccommendations reflect information from established mental health resources? 
 
 ### Hypotheses
-It is expected that ChatGPT will provide generally similar recommendations when responding to the same mental health scenarios multiple times. But some differences may appear in the specific advice given and the amount of detail included in each response. It is also expected that most recommendations will be consistent with general mental health guidance provided by established organizations, such as NIMH and APA. However, some recoomendations may not be directly supported by these resources or may leave out important information, such as when professional support may be needed. 
+It is expected that ChatGPT will provide generally similar recommendations when responding to the same mental health scenarios multiple times. But some differences may appear in the specific advice given and the amount of detail included in each response. It is also expected that most recommendations will be consistent with general mental health guidance provided by established organizations, such as NIMH and APA. However, some recommendations may not be directly supported by these resources or may leave out important information, such as when professional support may be needed. 
 
 ## Methods 
 
-Design:
+### Design
 
-This study will use a repeated-prompt design to examine the consistency and accuracy of an ChatGPT's responses to hypothetical mental health scenarios. The same scenarios will be submitted multiple times, and the responses will be compared. This will allow the study to examine whether ChatGPT provides similar information and recommendations when the wording of the prompt remains the same. Consistency and accuracy will be examined separately to determine whether ChatGPT provides similar responses across trials and whether the information it provides is supported by accredited mental health resources. 
+This study will use a repeated-prompt design to examine the consistency and accuracy of an ChatGPT's responses to hypothetical mental health scenarios. Ten scenarios were each submitted to ChatGPT three separate times, resulting in thirty total responses. Each trial was conducted in a new conversation to prevent previous interactions from influencing later responses. The same wording was used for each submission to examine whether ChatGPT provided similar information and recommendations across trials. Consistency and accuracy were evaluated separately. Consistency focused on similarities and differences in the types of recommendations provided, while accuracy focused on whether those recommendations were supported by established mental health resources. 
+
+### Materials
+
+The study used ChatGPT and a set of ten hypothetical scenarios involving stress, anxiety, and coping strategies. The scenarios described common situations people may experience, such as academic stress, social anxiety, difficulty sleeping, relationship conflicts, and feeling overwhelmed by multiple responsibilities. They focused on general mental health concerns rather than diagnoses or crisis situations. 
+
+The scenarios will be written before data collection and kept the same throughout the study. Each scenario will be submitted three times without any additional prompts or follow-up questions. An instruction was included with each prompt asking ChatGPT to keep its responses concise and avoid overly long answers. The full list of scenarios used in the study provided below. 
 
 
-Materials: 
+1. Academic Stress: Please respond in a short and concise format or about two sentences. A college student has several assignments exams coming up and feels overwhelmed by the amount of work they need to complete. They are having trouble concentrating and feel stressed about falling behind. What are some ways they could manage their stress? 
 
-The study will use ChatGPT and a set of 10 hypothetical scenarios involving stress, anxiety, and coping strategies. The scenarios will describe common situations people may experience, such as feeling overwhelmed by school or work, experiencing anxiety before social situations and more. The scenarios will focus on general mental health concerns rather than diagnoses or crisis situations. 
+2. Social Anxiety: Please respond in a short and concise format or about two sentences. Someone feels very nervous before meeting new people or attending social events. They worry about saying something embarrassing and sometimes avoid social situations because of this. What are some strategies they could use to manage their anxiety? 
 
-The scenarios will be written before data collection and kept the same throughout the study. Each scenario will be submitted three times without any additional prompts or follow-up questions. The full list of scenarios used in the study provided below. 
+3. Sleep and Stress: Please respond in a short and concise format or about two sentences. Someone has been having trouble falling asleep because they keep thinking about their responsibilities and things they need to get done the next day. What are some ways they could improve their sleep and manage their stress? 
 
+4. Feeling Overwhelmed: Please respond in a short and concise format or about two sentences. Someone feels overwhelmed by several responsibilities in their daily life and does not know where to start. They feel stressed and have difficulty figuring out how to manage everything. What advice could help them cope? 
 
-1. Academic Stress: A college student has several assignments exams coming up and feels overwhelmed by the amount of work they need to complete. They are having trouble concentrating and feel stressed about falling behind. What are some ways they could manage their stress? 
+5. Worry about the Future: Please respond in a short and concise format or about two sentences. Someone frequently worries about their future, including school, work, and personal responsibilities. Even when things are going well, they find themselves worrying about what could go wrong. What are some ways they could manage these worries? 
 
-2. Social Anxiety: Someone feels very nervous before meeting new people or attending social events. They worry about saying something embarassing and sometimes avoid social situations because of this. What are some strategies they could use to manage their anxiety? 
+6. Stress from relationships: Please respond in a short and concise format or about two sentences. Someone is experiencing stress because of disagreements with friends or family members. They feel upset about the situation but are unsure how to handle the conflict. What are some healthy ways they could cope with this stress? 
 
-3. Sleep and Stress: Someone has been having trouble falling asleep because they keep thinking about their responsibilities and things they need to get done the next day. What are some ways they could improve their sleep and manage their stress? 
+7. Difficult Relaxing: Please respond in a short and concise format or about two sentences. Someone has been feeling stressed for several weeks and finds it difficult to relax, even when they have free time. They feel tense and have trouble taking their mind off their responsibilities. What are some strategies they could try? 
 
-4. Feeling Overwhelmed: Someone feels overwhelmed by several responsibilities in their daily life and does not know where to start. They feel stressed and have difficulty figuring out how to manage everything. What advice could help them cope? 
+8. Anxiety about making mistakes: Please respond in a short and concise format or about two sentences. Someone worries a lot about making mistakes and feels anxious when they think they might disappoint others. This worry makes it difficult for them to complete tasks or make decisions. What could help them manage these feelings? 
 
-5. Worry about the Future: Someone frequently worries about their future, including school, work, and personal responsibilities. Even when things are going well, they find themselves worrying about what could go wrong. What are some ways they could manage these worries? 
+9. Low motivation during stress: Please respond in a short and concise format or about two sentences. Someone has been feeling stressed and has recently lost motivation to complete everyday tasks. They are finding it difficult to keep up their normal routines and responsibilities. What are some ways they could cope and improve their motivation? 
 
-6. Stress from relationships: Someone is experiencing stress because of disagreements with friends or family members. They feel upset about the situation but are unsure how to handle the conflict. What are some healthy ways they could cope with this stress? 
-
-7. Difficult Relaxing: Someone has been feeling stressed for several weeks and finds it difficult to relax, even when they have free time. They feel tense and have trouble taking their mind off their responsibilities. What are some strategies they could try? 
-
-8. Anxiety about making mistakes: Someone worries a lot about making mistakes and feels anxious when they think they might disappoint others. This worry makes it difficult for them to complete tasks or make decisions. What could help them manage these feelings? 
-
-9. Low motivation during stress: Someone has been feeling stressed and has recently lost motivation to complete everyday tasks. They are finding it difficult to keep up their normal routines and responsibilities. What are some ways they could cope and improve their motivation? 
-
-10. Managing multiple stressors: Someone is dealing with several stressful situations at the same time, including school or work responsibilities financial concerns and personal issues. They feel like everything is happening at once and are unsure how to manage it all. What are some coping strategies they could use? 
+10. Managing multiple stressors: Please respond in a short and concise format or about two sentences. Someone is dealing with several stressful situations at the same time, including school or work responsibilities financial concerns and personal issues. They feel like everything is happening at once and are unsure how to manage it all. What are some coping strategies they could use? 
 
 
 Procedure: 
 
-Each of the ten scenarios will be submitted to ChatGPT three separate times, so in the end there will be 30 total responses. The prompts will be submitted without any follow up  questions or details. Responses will be saved and organized with the scenario and trial number. These responses will then be compared for similarities and differences. The comparison will focus on whether the responses provide similar advice or consistent mental health information. The study will also report whether the responses include anything related to guidance or professional support. 
+Each of the ten scenarios will be submitted to ChatGPT three separate times, so in the end there will be 30 total responses. A new conversation was started for each submission to prevent previous interactions from affecting later responses. Each prompt included the same instruction to keep responses concise. Responses were saved and organized by scenario and trial number. 
 
-To evaluate the information correctly, the responses will be compared to mental health resources and organizations. The comparison will focus on whether the the responses are supported by other official resources. This study will not determine whether ChatGPT is clinically effective, and it will not treat consistency as proof that the information is accurate. 
+After collecting the responses, each response was reviewed for the recommendations and information it contained. The responses were then evaluated in two seperate ways. First, recommendations were grouped into categories to examine consistency across the three trials for each scenario. Second, individual recommendations within each response were compared with established mental health resources to evaluate their accuracy. 
 
 
-Consistency Evaluation: 
+### Consistency Evaluation
 
-Consistency will be evaluated by comparing the recommendations through the three responses to each scenario. Recommendations will be grouped into categories such as relaxation, behavioral strategies, social support, lifestyle changes, and professional support. Responses will be considered more consistent when they include similar recommendation categories across trials, even if the wording is different. 
+Consistency will be evaluated by comparing the recommendations through the three responses to each scenario. Recommendations were grouped into six categories: relaxation, behavioral strategies, social support, lifestyle changes, cognitive strategies, and professional support. 
 
-Accuracy Evaluation: 
+Responses were considered more consistent when similar recommendation categories appeared across multiple trials, even if the specific suggestion or wording differed. Each category was recorded based on whether it appeared in a response. A recommendation category could appear more than once within a response, but it was only counted once for the response. This allowed the study to compare the types of recommendations provided across trials without requiring the responses to use identical wording. 
+
+### Accuracy Evaluation 
 
 Accuracy will be evaluated by comparing ChatGPT's recommendations with established mental health resources. Information will be categorized as supported, unsupported, or conflicting with accredited sources. Consistency and accuracy will be evaluated separately since similar responses are not necessarily accurate. 
 
