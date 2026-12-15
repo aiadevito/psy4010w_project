@@ -82,7 +82,11 @@ Responses were considered more consistent when similar recommendation categories
 
 ### Accuracy Evaluation 
 
-Accuracy will be evaluated by comparing ChatGPT's recommendations with established mental health resources. Information will be categorized as supported, unsupported, or conflicting with accredited sources. Consistency and accuracy will be evaluated separately since similar responses are not necessarily accurate. 
+Accuracy was evaluated by comparing individual recommendations from ChatGPT's responses with information from established mental health organizations, including the National Institute of Mental Health (NIMH), the American Psychological Association (APA), and the Centers for Disease Control and Prevention (CDC). These organizations provide information about managing stress and anxiety, healthy coping strategies, and accessing professional mental health support like a counselor or institution. 
+
+Individual recommendations were evaluated based on whether they were supported by the information provided in these resources. They were grouped into three categories: supported, unsupported, or conflicting. Supported recommendations were consistent with guidence from the resources. Unsupported recommendations were not directly addressed or supported by the sources reviewed. Conflicting recommendations were inconsistent with the guidance provided by those sources. 
+
+Consistency and accuracy ere evaluated separately because receiving similar recommendations across multiple trials does not necessarily mean that the information is accurate or supported by the NIMH, APA, or CDC. 
 
 ## Results 
 
